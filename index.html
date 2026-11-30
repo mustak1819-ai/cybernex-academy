@@ -1,0 +1,2106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CyberNex Academy | Learn Cybersecurity Safely</title>
+<meta name="description" content="CyberNex Academy is a beginner-friendly cybersecurity learning website covering computer basics, Linux, networking, and cybersecurity fundamentals through lessons and quizzes.">
+<meta name="keywords" content="CyberNex Academy, cybersecurity learning, computer basics, Linux, networking, cybersecurity education, ethical cybersecurity">
+<meta name="author" content="M.M.M.Meherab">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://mustak1819-ai.github.io/cyber-learning-hub/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CyberNex Academy | Learn Cybersecurity Safely">
+<meta property="og:description" content="Learn computer basics, Linux, networking, and cybersecurity fundamentals step by step.">
+<meta property="og:url" content="https://mustak1819-ai.github.io/cyber-learning-hub/">
+<meta property="og:site_name" content="CyberNex Academy">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="CyberNex Academy | Learn Cybersecurity Safely">
+<meta name="twitter:description" content="Beginner-friendly lessons in computers, Linux, networking, and cybersecurity.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "CyberNex Academy",
+  "url": "https://mustak1819-ai.github.io/cyber-learning-hub/",
+  "description": "A beginner-friendly website for learning computer basics, Linux, networking, and cybersecurity fundamentals.",
+  "founder": {"@type": "Person", "name": "M.M.M.Meherab"}
+}
+</script>
+    
+<link rel="icon" type="image/png" href="logo.png">
+    
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+:root{
+    --bg:#070707;
+    --card:#111111;
+    --text:#ffffff;
+    --muted:#aaaaaa;
+    --accent:#00ff88;
+    --border:#292929;
+    --wrong:#ff4545;
+}
+
+body.light{
+    --bg:#f3f3f3;
+    --card:#ffffff;
+    --text:#111111;
+    --muted:#555555;
+    --accent:#008f55;
+    --border:#dddddd;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
+    transition:.3s;
+}
+
+header{
+    text-align:center;
+    padding:25px 15px;
+    border-bottom:1px solid var(--border);
+    position:relative;
+}
+
+header h1{
+    color:var(--accent);
+    font-size:28px;
+}
+
+header p{
+    color:var(--muted);
+}
+
+#themeButton{
+    position:absolute;
+    right:15px;
+    top:15px;
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    border:1px solid var(--border);
+    background:var(--card);
+    color:var(--text);
+    font-size:22px;
+}
+
+.hero{
+    text-align:center;
+    padding:35px 15px;
+}
+
+.hero h2{
+    color:var(--accent);
+    margin-bottom:8px;
+}
+
+.hero p{
+    color:var(--muted);
+}
+
+.container{
+    width:94%;
+    max-width:900px;
+    margin:auto;
+}
+
+/* SEARCH */
+
+.search-area{
+    background:var(--card);
+    border:1px solid var(--border);
+    padding:18px;
+    border-radius:12px;
+    margin-bottom:25px;
+}
+
+#searchBox{
+    width:100%;
+    padding:13px;
+    border-radius:8px;
+    border:1px solid var(--border);
+    background:var(--bg);
+    color:var(--text);
+    font-size:16px;
+    outline:none;
+}
+
+.filters{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    margin-top:12px;
+}
+
+.filter{
+    padding:8px 12px;
+    border-radius:20px;
+    border:1px solid var(--border);
+    background:var(--bg);
+    color:var(--text);
+    cursor:pointer;
+}
+
+.filter.active{
+    background:var(--accent);
+    color:#000;
+}
+
+/* PROGRESS */
+
+.progress-box{
+    margin-bottom:25px;
+}
+
+.progress-info{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:6px;
+    color:var(--muted);
+}
+
+.progress{
+    width:100%;
+    height:10px;
+    background:var(--border);
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.progress-bar{
+    width:0%;
+    height:100%;
+    background:var(--accent);
+    transition:.4s;
+}
+
+/* STEPS */
+
+.section-title{
+    text-align:center;
+    margin:35px 0 20px;
+}
+
+.section-title h2{
+    color:var(--accent);
+}
+
+.step{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-left:4px solid var(--accent);
+    border-radius:12px;
+    padding:20px;
+    margin-bottom:16px;
+}
+
+.step-number{
+    color:var(--accent);
+    font-weight:bold;
+    font-size:14px;
+}
+
+.question{
+    font-size:18px;
+    font-weight:bold;
+    margin:7px 0;
+}
+
+.answer{
+    color:var(--muted);
+}
+
+.answer strong{
+    color:var(--accent);
+}
+
+.category{
+    display:inline-block;
+    margin-top:12px;
+    padding:4px 9px;
+    border-radius:15px;
+    background:rgba(0,255,136,.1);
+    color:var(--accent);
+    font-size:12px;
+}
+
+code{
+    background:#222;
+    color:#00ff88;
+    padding:2px 6px;
+    border-radius:4px;
+}
+
+/* MCQ */
+
+.mcq{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:20px;
+    margin-bottom:18px;
+}
+
+.mcq h3{
+    margin-bottom:12px;
+}
+
+.option{
+    width:100%;
+    text-align:left;
+    padding:11px;
+    margin:7px 0;
+    border-radius:8px;
+    border:1px solid var(--border);
+    background:var(--bg);
+    color:var(--text);
+    cursor:pointer;
+}
+
+.option:hover{
+    border-color:var(--accent);
+}
+
+.option.correct{
+    background:rgba(0,255,136,.15);
+    border-color:var(--accent);
+}
+
+.option.wrong{
+    background:rgba(255,69,69,.15);
+    border-color:var(--wrong);
+}
+
+.result{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+.score-box{
+    text-align:center;
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:25px;
+    margin:25px 0;
+}
+
+#score{
+    font-size:30px;
+    color:var(--accent);
+    font-weight:bold;
+}
+
+.restart{
+    margin-top:15px;
+    padding:10px 20px;
+    border:0;
+    border-radius:8px;
+    background:var(--accent);
+    color:#000;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+footer{
+    margin-top:50px;
+    padding:30px 15px;
+    text-align:center;
+    border-top:1px solid var(--border);
+    color:var(--muted);
+}
+
+footer strong{
+    color:var(--accent);
+}
+
+.hidden{
+    display:none;
+}
+
+@media(max-width:600px){
+
+    header h1{
+        font-size:23px;
+        padding-right:40px;
+    }
+
+    .question{
+        font-size:17px;
+    }
+}
+
+/* LESSON COMPLETION + RESPONSIVE FIXES */
+.step-actions{display:flex;justify-content:flex-end;margin-top:14px}
+.complete-btn{border:1px solid var(--accent);background:transparent;color:var(--text);padding:9px 13px;border-radius:8px;font-weight:700;cursor:pointer}
+.complete-btn.done{background:var(--accent);color:#000}
+.step.is-completed{opacity:.82}
+#noResults{display:none;text-align:center;color:var(--muted);padding:18px}
+button,input{font-family:inherit}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:600px){.container{width:95%}.step{padding:16px}.filters{gap:6px}.filter{padding:8px 10px}header{padding-top:68px}}
+
+
+/* CyberNex redesigned UI */
+:root{--bg:#080d12;--card:#111b25;--text:#eaf3fb;--muted:#9db0c2;--accent:#38f3a3;--border:#263849;--wrong:#ff5265;--good:#38f3a3;}
+body.light{--bg:#f2f7fb;--card:#ffffff;--text:#172536;--muted:#56697b;--accent:#087b50;--border:#d4e0e8;--wrong:#c52840;--good:#087b50;}
+body{background:radial-gradient(ellipse at top, color-mix(in srgb,var(--accent) 8%,var(--bg)),var(--bg) 65%);min-height:100vh}
+header h1{letter-spacing:1px} header p{margin-top:6px}
+button,.filter{transition:transform .15s,background .2s,color .2s,border-color .2s}
+button:active,.filter:active{transform:scale(.98)}
+.interface-nav{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin:8px auto 25px;padding:0 12px;max-width:950px}
+.interface-nav button{background:var(--card);color:var(--text);border:1px solid var(--border);padding:11px 15px;border-radius:12px;font-weight:700;cursor:pointer}
+.interface-nav button.active{background:var(--accent);color:#062016;border-color:var(--accent)}
+#translateBox{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;padding:12px;margin:0 auto 20px;max-width:950px;color:var(--text)}
+#google_translate_element{background:var(--card);padding:7px;border-radius:9px;border:1px solid var(--border)}
+.interface-pane{animation:fadeIn .25s ease} @keyframes fadeIn{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:none}}
+.mcq{background:var(--card);border:1px solid var(--border);border-radius:15px;padding:17px;margin:14px 0;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+.option{display:block;width:100%;text-align:left;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:12px;margin:8px 0;cursor:pointer}
+.option.correct{background:color-mix(in srgb,var(--good) 17%,var(--card));border:2px solid var(--good);color:var(--text)}
+.option.wrong{background:color-mix(in srgb,var(--wrong) 17%,var(--card));border:2px solid var(--wrong);color:var(--text)}
+.option:disabled{opacity:1;cursor:default}
+.result{min-height:1.5em;font-weight:700;margin-top:8px}
+.score-box{background:var(--card);border:1px solid var(--border);border-radius:15px;padding:20px;margin:20px 0;text-align:center}
+.glossary-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}
+.glossary-card{background:var(--card);border:1px solid var(--border);border-radius:13px;padding:15px}
+.glossary-card h3{color:var(--accent);margin-bottom:5px}
+@media(max-width:600px){.interface-nav button{flex:1 1 40%;padding:10px}.hero{padding:24px 12px}}
+
+
+/* Premium responsive refresh */
+:root{--accent:#00e6a0;--good:#22c55e;--wrong:#ef4444;}
+body{background-image:radial-gradient(ellipse at 10% 0%,rgba(0,230,160,.08),transparent 45%),radial-gradient(ellipse at 90% 20%,rgba(56,189,248,.06),transparent 38%);}
+header{min-height:110px;padding:62px 18px 24px;background:linear-gradient(135deg,rgba(0,230,160,.06),transparent);}
+header h1{letter-spacing:1.5px;font-size:clamp(24px,5vw,38px);}
+.hero{margin:18px auto;max-width:1100px;border:1px solid var(--border);border-radius:22px;background:linear-gradient(135deg,rgba(0,230,160,.10),rgba(56,189,248,.04));box-shadow:0 15px 45px rgba(0,0,0,.15);}
+.container{max-width:1100px;margin:auto;padding:12px;}
+.interface-nav{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:18px auto 24px;}
+.interface-nav button,.filters button,.complete-btn,.restart{border-radius:12px!important;transition:transform .18s,box-shadow .18s!important;}
+.interface-nav button:hover,.filters button:hover,.complete-btn:hover,.restart:hover{transform:translateY(-2px);box-shadow:0 7px 20px rgba(0,230,160,.12);}
+.interface-nav button.active{background:var(--accent)!important;color:#07120f!important;font-weight:800;}
+.step,.mcq,.glossary-card,.search-area,.section-title{border-radius:16px!important;box-shadow:0 6px 25px rgba(0,0,0,.12);}
+.step{margin-bottom:15px;padding:18px!important;border:1px solid var(--border)!important;}
+.mcq{padding:18px;margin:16px 0;border:1px solid var(--border);background:var(--card);}
+.mcq .option{display:block;width:100%;text-align:left;padding:12px;margin:8px 0;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--text);cursor:pointer;}
+.mcq .option.correct{background:rgba(34,197,94,.17)!important;border:2px solid var(--good)!important;color:var(--text)!important;}
+.mcq .option.wrong{background:rgba(239,68,68,.16)!important;border:2px solid var(--wrong)!important;color:var(--text)!important;}
+.mcq .option:disabled{opacity:1;cursor:default;}
+.interface-pane{min-height:40vh;}
+.extra-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:16px 0;}
+.info-card{border:1px solid var(--border);background:var(--card);padding:18px;border-radius:16px;}
+.info-card h3{color:var(--accent);margin-bottom:8px;}
+.info-card li{margin:7px 0 7px 20px;}
+#translateBox{position:absolute;left:14px;top:14px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;max-width:calc(100% - 75px);padding:5px 8px!important;margin:0!important;font-size:13px;z-index:2;}
+#google_translate_element{max-width:185px;overflow:hidden;background:transparent!important;border:0!important;padding:0!important;}
+.goog-te-gadget{font-size:12px!important;color:var(--muted)!important;}
+.goog-te-gadget .goog-te-combo{max-width:170px;margin:2px!important;padding:6px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--text);}
+.goog-te-banner-frame,.goog-te-balloon-frame{display:none!important;}body{top:0!important;}
+footer{margin-top:35px;padding:24px;border-top:1px solid var(--border);background:rgba(0,0,0,.03);}
+@media(max-width:600px){header{padding-top:70px}.hero{padding:22px 12px;margin:10px}.interface-nav button{flex:1 1 40%;font-size:14px}#translateBox{left:8px;top:10px;font-size:11px;max-width:calc(100% - 65px)}#google_translate_element{max-width:145px}.goog-te-gadget .goog-te-combo{max-width:145px;font-size:12px}.step{padding:14px!important}}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div id="translateBox"><strong>🌐</strong><div id="google_translate_element"></div></div>
+
+<button id="themeButton" type="button" onclick="toggleTheme()" title="Toggle theme">🌙</button>
+
+<h1>CYBERNEX ACADEMY</h1>
+
+<p>Beginner to Advanced Cybersecurity Basics</p>
+
+</header>
+
+
+<section class="hero">
+
+<h2>🛡️ Learn Cybersecurity Safely</h2>
+
+<p>
+Computer • Linux • Networking • Kali Linux • Cybersecurity
+</p>
+
+</section>
+
+
+<main class="container">
+
+<nav class="interface-nav" aria-label="Site sections">
+<button class="active" onclick="showPane('lessonsPane',this)">📚 Lessons</button>
+<button onclick="showPane('quizPane',this)">📝 Quiz</button>
+<button onclick="showPane('glossaryPane',this)">📖 Glossary</button>
+<button onclick="showPane('roadmapPane',this)">🧭 Roadmap</button>
+<button onclick="showPane('tipsPane',this)">💡 Study Tips</button>
+<button onclick="showPane('safePane',this)">🧪 Safe Practice</button>
+</nav>
+<div id="lessonsPane" class="interface-pane">
+
+
+
+<!-- SEARCH -->
+
+<div class="search-area">
+
+<input
+type="text"
+id="searchBox"
+placeholder="🔎 Search questions..."
+onkeyup="searchSteps()"
+>
+
+<div class="filters">
+
+<button class="filter active" onclick="filterCategory('all',this)">
+All
+</button>
+
+<button class="filter" onclick="filterCategory('Computer',this)">
+Computer
+</button>
+
+<button class="filter" onclick="filterCategory('Linux',this)">
+Linux
+</button>
+
+<button class="filter" onclick="filterCategory('Networking',this)">
+Networking
+</button>
+
+<button class="filter" onclick="filterCategory('Security',this)">
+Security
+</button>
+
+</div>
+
+</div>
+
+
+<!-- PROGRESS -->
+
+<div class="progress-box">
+
+<div class="progress-info">
+
+<span>Learning Progress</span>
+
+<span id="progressText">0 / 100</span>
+
+</div>
+
+<div class="progress">
+
+<div class="progress-bar" id="progressBar"></div>
+
+</div>
+
+</div>
+
+
+<div class="section-title">
+
+<h2>📚 100 Learning Steps</h2>
+
+<p>Start from the basics and move gradually toward advanced concepts.</p>
+
+</div>
+
+
+<div id="stepsContainer">
+<div id="noResults">No lessons found. Try another search or category.</div>
+
+
+<!-- STEP 1 -->
+
+<div class="step" data-category="Computer">
+
+<div class="step-number">STEP 01</div>
+
+<div class="question">
+What is a computer?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+A computer is an electronic device that processes data,
+performs calculations and produces information.
+</div>
+
+<span class="category">Computer</span>
+
+</div>
+
+
+<!-- STEP 2 -->
+
+<div class="step" data-category="Computer">
+
+<div class="step-number">STEP 02</div>
+
+<div class="question">
+What is hardware?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+Hardware means the physical parts of a computer,
+such as CPU, RAM, keyboard, mouse and storage.
+</div>
+
+<span class="category">Computer</span>
+
+</div>
+
+
+<!-- STEP 3 -->
+
+<div class="step" data-category="Computer">
+
+<div class="step-number">STEP 03</div>
+
+<div class="question">
+What is software?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+Software is a collection of programs and instructions
+that tell a computer what to do.
+</div>
+
+<span class="category">Computer</span>
+
+</div>
+
+
+<!-- STEP 4 -->
+
+<div class="step" data-category="Computer">
+
+<div class="step-number">STEP 04</div>
+
+<div class="question">
+What is an operating system?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+An operating system manages computer hardware
+and provides an environment for applications.
+</div>
+
+<span class="category">Computer</span>
+
+</div>
+
+
+<!-- STEP 5 -->
+
+<div class="step" data-category="Linux">
+
+<div class="step-number">STEP 05</div>
+
+<div class="question">
+What is Linux?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+Linux is a family of open-source operating systems
+widely used on computers and servers.
+</div>
+
+<span class="category">Linux</span>
+
+</div>
+
+
+<!-- STEP 6 -->
+
+<div class="step" data-category="Linux">
+
+<div class="step-number">STEP 06</div>
+
+<div class="question">
+What is the Linux terminal?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+The terminal is a text-based interface used
+to interact with Linux using commands.
+</div>
+
+<span class="category">Linux</span>
+
+</div>
+
+
+<!-- STEP 7 -->
+
+<div class="step" data-category="Linux">
+
+<div class="step-number">STEP 07</div>
+
+<div class="question">
+What does pwd do?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+The <code>pwd</code> command displays
+the current working directory.
+</div>
+
+<span class="category">Linux</span>
+
+</div>
+
+
+<!-- STEP 8 -->
+
+<div class="step" data-category="Linux">
+
+<div class="step-number">STEP 08</div>
+
+<div class="question">
+What does ls do?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+The <code>ls</code> command displays files
+and directories.
+</div>
+
+<span class="category">Linux</span>
+
+</div>
+
+
+<!-- STEP 9 -->
+
+<div class="step" data-category="Linux">
+
+<div class="step-number">STEP 09</div>
+
+<div class="question">
+What does cd mean?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+<code>cd</code> means change directory.
+It is used to move between folders.
+</div>
+
+<span class="category">Linux</span>
+
+</div>
+
+
+<!-- STEP 10 -->
+
+<div class="step" data-category="Networking">
+
+<div class="step-number">STEP 10</div>
+
+<div class="question">
+What is networking?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+Networking is the process of connecting devices
+so they can communicate and share information.
+</div>
+
+<span class="category">Networking</span>
+
+</div>
+
+
+<!-- STEP 11 -->
+
+<div class="step" data-category="Networking">
+
+<div class="step-number">STEP 11</div>
+
+<div class="question">
+What is an IP address?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+An IP address identifies a device or network
+interface on an IP network.
+</div>
+
+<span class="category">Networking</span>
+
+</div>
+
+
+<!-- STEP 12 -->
+
+<div class="step" data-category="Networking">
+
+<div class="step-number">STEP 12</div>
+
+<div class="question">
+What is IPv4?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+IPv4 uses 32-bit addresses, commonly written
+like 192.168.1.1.
+</div>
+
+<span class="category">Networking</span>
+
+</div>
+
+
+<!-- STEP 13 -->
+
+<div class="step" data-category="Networking">
+
+<div class="step-number">STEP 13</div>
+
+<div class="question">
+What is IPv6?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+IPv6 uses 128-bit addresses and provides
+a much larger address space.
+</div>
+
+<span class="category">Networking</span>
+
+</div>
+
+
+<!-- STEP 14 -->
+
+<div class="step" data-category="Networking">
+
+<div class="step-number">STEP 14</div>
+
+<div class="question">
+What is a MAC address?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+A MAC address is a hardware-level identifier
+associated with a network interface.
+</div>
+
+<span class="category">Networking</span>
+
+</div>
+
+
+<!-- STEP 15 -->
+
+<div class="step" data-category="Networking">
+
+<div class="step-number">STEP 15</div>
+
+<div class="question">
+What is a router?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+A router forwards network traffic between
+different networks.
+</div>
+
+<span class="category">Networking</span>
+
+</div>
+
+
+<!-- STEP 16 -->
+
+<div class="step" data-category="Networking">
+
+<div class="step-number">STEP 16</div>
+
+<div class="question">
+What is a switch?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+A switch connects devices within a local network
+and forwards traffic to the appropriate device.
+</div>
+
+<span class="category">Networking</span>
+
+</div>
+
+
+<!-- STEP 17 -->
+
+<div class="step" data-category="Networking">
+
+<div class="step-number">STEP 17</div>
+
+<div class="question">
+What is DNS?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+DNS translates human-readable domain names
+into IP addresses.
+</div>
+
+<span class="category">Networking</span>
+
+</div>
+
+
+<!-- STEP 18 -->
+
+<div class="step" data-category="Networking">
+
+<div class="step-number">STEP 18</div>
+
+<div class="question">
+What is HTTP?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+HTTP is a protocol used for communication
+between browsers and web servers.
+</div>
+
+<span class="category">Networking</span>
+
+</div>
+
+
+<!-- STEP 19 -->
+
+<div class="step" data-category="Networking">
+
+<div class="step-number">STEP 19</div>
+
+<div class="question">
+What is HTTPS?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+HTTPS protects HTTP communication using
+TLS encryption.
+</div>
+
+<span class="category">Networking</span>
+
+</div>
+
+
+<!-- STEP 20 -->
+
+<div class="step" data-category="Computer">
+
+<div class="step-number">STEP 20</div>
+
+<div class="question">
+What is a web browser?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+A web browser is software used to access
+and display websites.
+</div>
+
+<span class="category">Computer</span>
+
+</div>
+
+
+<!-- STEP 21 -->
+
+<div class="step" data-category="Security">
+
+<div class="step-number">STEP 21</div>
+
+<div class="question">
+What is cybersecurity?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+Cybersecurity is the practice of protecting
+systems, networks and information.
+</div>
+
+<span class="category">Security</span>
+
+</div>
+
+
+<!-- STEP 22 -->
+
+<div class="step" data-category="Security">
+
+<div class="step-number">STEP 22</div>
+
+<div class="question">
+What is ethical hacking?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+Ethical hacking is authorized security testing
+performed to identify vulnerabilities.
+</div>
+
+<span class="category">Security</span>
+
+</div>
+
+
+<!-- STEP 23 -->
+
+<div class="step" data-category="Security">
+
+<div class="step-number">STEP 23</div>
+
+<div class="question">
+What is a vulnerability?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+A vulnerability is a weakness in a system
+that could potentially be exploited.
+</div>
+
+<span class="category">Security</span>
+
+</div>
+
+
+<!-- STEP 24 -->
+
+<div class="step" data-category="Security">
+
+<div class="step-number">STEP 24</div>
+
+<div class="question">
+What is malware?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+Malware is malicious software designed
+to cause harm or unauthorized access.
+</div>
+
+<span class="category">Security</span>
+
+</div>
+
+
+<!-- STEP 25 -->
+
+<div class="step" data-category="Security">
+
+<div class="step-number">STEP 25</div>
+
+<div class="question">
+What is phishing?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+Phishing is a social-engineering technique
+used to trick people into revealing information
+or performing unsafe actions.
+</div>
+
+<span class="category">Security</span>
+
+</div>
+
+
+<!-- STEP 26 -->
+
+<div class="step" data-category="Security">
+
+<div class="step-number">STEP 26</div>
+
+<div class="question">
+What is authentication?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+Authentication verifies the identity
+of a user or system.
+</div>
+
+<span class="category">Security</span>
+
+</div>
+
+
+<!-- STEP 27 -->
+
+<div class="step" data-category="Security">
+
+<div class="step-number">STEP 27</div>
+
+<div class="question">
+What is authorization?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+Authorization determines what an authenticated
+user is allowed to access.
+</div>
+
+<span class="category">Security</span>
+
+</div>
+
+
+<!-- STEP 28 -->
+
+<div class="step" data-category="Security">
+
+<div class="step-number">STEP 28</div>
+
+<div class="question">
+What is encryption?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+Encryption transforms readable information
+into protected ciphertext.
+</div>
+
+<span class="category">Security</span>
+
+</div>
+
+
+<!-- STEP 29 -->
+
+<div class="step" data-category="Security">
+
+<div class="step-number">STEP 29</div>
+
+<div class="question">
+What is two-factor authentication?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+2FA adds another verification step
+in addition to a password.
+</div>
+
+<span class="category">Security</span>
+
+</div>
+
+
+<!-- STEP 30 -->
+
+<div class="step" data-category="Security">
+
+<div class="step-number">STEP 30</div>
+
+<div class="question">
+What is a firewall?
+</div>
+
+<div class="answer">
+<strong>Answer:</strong>
+A firewall controls network traffic according
+to security rules.
+</div>
+
+<span class="category">Security</span>
+
+</div>
+
+
+<!-- 31-100 -->
+
+<div class="step" data-category="Linux">
+<div class="step-number">STEP 31</div>
+<div class="question">What is Kali Linux?</div>
+<div class="answer"><strong>Answer:</strong> Kali Linux is a Linux distribution designed for security testing and digital forensics.</div>
+<span class="category">Linux</span>
+</div>
+
+<div class="step" data-category="Linux">
+<div class="step-number">STEP 32</div>
+<div class="question">Why is Kali Linux used in cybersecurity?</div>
+<div class="answer"><strong>Answer:</strong> It provides many security-testing and analysis tools in one environment.</div>
+<span class="category">Linux</span>
+</div>
+
+<div class="step" data-category="Computer">
+<div class="step-number">STEP 33</div>
+<div class="question">What is RAM?</div>
+<div class="answer"><strong>Answer:</strong> RAM is temporary memory used by a computer while programs are running.</div>
+<span class="category">Computer</span>
+</div>
+
+<div class="step" data-category="Computer">
+<div class="step-number">STEP 34</div>
+<div class="question">What is a CPU?</div>
+<div class="answer"><strong>Answer:</strong> The CPU executes instructions and performs calculations for a computer.</div>
+<span class="category">Computer</span>
+</div>
+
+<div class="step" data-category="Computer">
+<div class="step-number">STEP 35</div>
+<div class="question">What is storage?</div>
+<div class="answer"><strong>Answer:</strong> Storage keeps data for longer periods, such as on SSDs or hard drives.</div>
+<span class="category">Computer</span>
+</div>
+
+<div class="step" data-category="Networking">
+<div class="step-number">STEP 36</div>
+<div class="question">What is TCP?</div>
+<div class="answer"><strong>Answer:</strong> TCP provides reliable and ordered delivery of data.</div>
+<span class="category">Networking</span>
+</div>
+
+<div class="step" data-category="Networking">
+<div class="step-number">STEP 37</div>
+<div class="question">What is UDP?</div>
+<div class="answer"><strong>Answer:</strong> UDP is a connectionless transport protocol with low overhead.</div>
+<span class="category">Networking</span>
+</div>
+
+<div class="step" data-category="Networking">
+<div class="step-number">STEP 38</div>
+<div class="question">What is a network port?</div>
+<div class="answer"><strong>Answer:</strong> A port is a logical endpoint used by network services.</div>
+<span class="category">Networking</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 39</div>
+<div class="question">What is a security patch?</div>
+<div class="answer"><strong>Answer:</strong> A security patch fixes known security problems in software.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 40</div>
+<div class="question">Why should software be updated?</div>
+<div class="answer"><strong>Answer:</strong> Updates can fix vulnerabilities, bugs and compatibility problems.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 41</div>
+<div class="question">What is a backup?</div>
+<div class="answer"><strong>Answer:</strong> A backup is a separate copy of important data used for recovery.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 42</div>
+<div class="question">What is least privilege?</div>
+<div class="answer"><strong>Answer:</strong> Users should receive only the permissions they need.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 43</div>
+<div class="question">What does CIA mean in cybersecurity?</div>
+<div class="answer"><strong>Answer:</strong> CIA means Confidentiality, Integrity and Availability.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 44</div>
+<div class="question">What is confidentiality?</div>
+<div class="answer"><strong>Answer:</strong> Confidentiality protects information from unauthorized access.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 45</div>
+<div class="question">What is integrity?</div>
+<div class="answer"><strong>Answer:</strong> Integrity protects information from unauthorized modification.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 46</div>
+<div class="question">What is availability?</div>
+<div class="answer"><strong>Answer:</strong> Availability means authorized users can access resources when needed.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Networking">
+<div class="step-number">STEP 47</div>
+<div class="question">What is bandwidth?</div>
+<div class="answer"><strong>Answer:</strong> Bandwidth describes the capacity of a network connection.</div>
+<span class="category">Networking</span>
+</div>
+
+<div class="step" data-category="Networking">
+<div class="step-number">STEP 48</div>
+<div class="question">What is latency?</div>
+<div class="answer"><strong>Answer:</strong> Latency is the delay involved in transmitting data.</div>
+<span class="category">Networking</span>
+</div>
+
+<div class="step" data-category="Networking">
+<div class="step-number">STEP 49</div>
+<div class="question">What is Wi-Fi?</div>
+<div class="answer"><strong>Answer:</strong> Wi-Fi allows devices to connect to networks wirelessly.</div>
+<span class="category">Networking</span>
+</div>
+
+<div class="step" data-category="Networking">
+<div class="step-number">STEP 50</div>
+<div class="question">What is Bluetooth?</div>
+<div class="answer"><strong>Answer:</strong> Bluetooth provides short-range wireless communication.</div>
+<span class="category">Networking</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 51</div>
+<div class="question">What is a VPN?</div>
+<div class="answer"><strong>Answer:</strong> A VPN creates an encrypted connection between a device and a VPN service.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 52</div>
+<div class="question">What is social engineering?</div>
+<div class="answer"><strong>Answer:</strong> Social engineering manipulates people into revealing information or taking actions.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 53</div>
+<div class="question">What is ransomware?</div>
+<div class="answer"><strong>Answer:</strong> Ransomware is malware that can prevent access to data or systems.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 54</div>
+<div class="question">What is spyware?</div>
+<div class="answer"><strong>Answer:</strong> Spyware is software designed to secretly collect information.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 55</div>
+<div class="question">What is antivirus software?</div>
+<div class="answer"><strong>Answer:</strong> Antivirus software helps detect and block malicious software.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 56</div>
+<div class="question">What is a security log?</div>
+<div class="answer"><strong>Answer:</strong> A security log records events that can help identify suspicious activity.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 57</div>
+<div class="question">What is incident response?</div>
+<div class="answer"><strong>Answer:</strong> Incident response is the process of handling security incidents.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 58</div>
+<div class="question">What is digital forensics?</div>
+<div class="answer"><strong>Answer:</strong> Digital forensics examines digital evidence in a structured manner.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 59</div>
+<div class="question">What is access control?</div>
+<div class="answer"><strong>Answer:</strong> Access control determines who or what can access resources.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 60</div>
+<div class="question">What is multi-factor authentication?</div>
+<div class="answer"><strong>Answer:</strong> MFA uses two or more different types of verification.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 61</div>
+<div class="question">What is a threat?</div>
+<div class="answer"><strong>Answer:</strong> A threat is something capable of causing harm to a system or its information.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 62</div>
+<div class="question">What is risk?</div>
+<div class="answer"><strong>Answer:</strong> Risk is the possibility that a threat may exploit a vulnerability and cause harm.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 63</div>
+<div class="question">What is a security policy?</div>
+<div class="answer"><strong>Answer:</strong> A security policy defines rules for protecting systems and information.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Linux">
+<div class="step-number">STEP 64</div>
+<div class="question">What is an open-source operating system?</div>
+<div class="answer"><strong>Answer:</strong> It is an operating system whose source code is available under its license terms.</div>
+<span class="category">Linux</span>
+</div>
+
+<div class="step" data-category="Linux">
+<div class="step-number">STEP 65</div>
+<div class="question">What is a Linux package?</div>
+<div class="answer"><strong>Answer:</strong> A package contains software and information needed to install or manage it.</div>
+<span class="category">Linux</span>
+</div>
+
+<div class="step" data-category="Linux">
+<div class="step-number">STEP 66</div>
+<div class="question">What is a Linux directory?</div>
+<div class="answer"><strong>Answer:</strong> A directory is a folder used to organize files and other directories.</div>
+<span class="category">Linux</span>
+</div>
+
+<div class="step" data-category="Linux">
+<div class="step-number">STEP 67</div>
+<div class="question">What is a file permission?</div>
+<div class="answer"><strong>Answer:</strong> File permissions control who can read, write or execute a file.</div>
+<span class="category">Linux</span>
+</div>
+
+<div class="step" data-category="Computer">
+<div class="step-number">STEP 68</div>
+<div class="question">What is a file system?</div>
+<div class="answer"><strong>Answer:</strong> A file system organizes and manages files on storage devices.</div>
+<span class="category">Computer</span>
+</div>
+
+<div class="step" data-category="Computer">
+<div class="step-number">STEP 69</div>
+<div class="question">What is an application?</div>
+<div class="answer"><strong>Answer:</strong> An application is software designed to perform a particular task.</div>
+<span class="category">Computer</span>
+</div>
+
+<div class="step" data-category="Computer">
+<div class="step-number">STEP 70</div>
+<div class="question">What is a process?</div>
+<div class="answer"><strong>Answer:</strong> A process is a running instance of a program.</div>
+<span class="category">Computer</span>
+</div>
+
+<div class="step" data-category="Networking">
+<div class="step-number">STEP 71</div>
+<div class="question">What is localhost?</div>
+<div class="answer"><strong>Answer:</strong> Localhost refers to the device itself, commonly represented by 127.0.0.1 in IPv4.</div>
+<span class="category">Networking</span>
+</div>
+
+<div class="step" data-category="Networking">
+<div class="step-number">STEP 72</div>
+<div class="question">What is a URL?</div>
+<div class="answer"><strong>Answer:</strong> A URL identifies the location of a resource on the web.</div>
+<span class="category">Networking</span>
+</div>
+
+<div class="step" data-category="Networking">
+<div class="step-number">STEP 73</div>
+<div class="question">What is a web server?</div>
+<div class="answer"><strong>Answer:</strong> A web server provides web content to clients such as browsers.</div>
+<span class="category">Networking</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 74</div>
+<div class="question">What is responsible disclosure?</div>
+<div class="answer"><strong>Answer:</strong> It means reporting security vulnerabilities to the appropriate owner safely.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 75</div>
+<div class="question">What is a bug bounty program?</div>
+<div class="answer"><strong>Answer:</strong> It allows authorized researchers to report vulnerabilities under defined rules.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 76</div>
+<div class="question">What is a cybersecurity lab?</div>
+<div class="answer"><strong>Answer:</strong> A controlled environment where cybersecurity concepts can be practiced safely.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 77</div>
+<div class="question">What is secure browsing?</div>
+<div class="answer"><strong>Answer:</strong> Secure browsing includes using trusted websites and avoiding suspicious links.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 78</div>
+<div class="question">Why should passwords be unique?</div>
+<div class="answer"><strong>Answer:</strong> Unique passwords reduce the risk of multiple accounts being affected by one leaked password.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 79</div>
+<div class="question">What is input validation?</div>
+<div class="answer"><strong>Answer:</strong> Input validation checks whether received data matches expected rules.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 80</div>
+<div class="question">Why is input validation important?</div>
+<div class="answer"><strong>Answer:</strong> Proper validation can reduce security problems caused by unexpected input.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Computer">
+<div class="step-number">STEP 81</div>
+<div class="question">What is HTML?</div>
+<div class="answer"><strong>Answer:</strong> HTML is used to structure content on web pages.</div>
+<span class="category">Computer</span>
+</div>
+
+<div class="step" data-category="Computer">
+<div class="step-number">STEP 82</div>
+<div class="question">What is CSS?</div>
+<div class="answer"><strong>Answer:</strong> CSS controls the appearance and layout of web pages.</div>
+<span class="category">Computer</span>
+</div>
+
+<div class="step" data-category="Computer">
+<div class="step-number">STEP 83</div>
+<div class="question">What is JavaScript?</div>
+<div class="answer"><strong>Answer:</strong> JavaScript adds interactive behavior to websites.</div>
+<span class="category">Computer</span>
+</div>
+
+<div class="step" data-category="Computer">
+<div class="step-number">STEP 84</div>
+<div class="question">What is an API?</div>
+<div class="answer"><strong>Answer:</strong> An API provides a defined way for software systems to communicate.</div>
+<span class="category">Computer</span>
+</div>
+
+<div class="step" data-category="Computer">
+<div class="step-number">STEP 85</div>
+<div class="question">What is Git?</div>
+<div class="answer"><strong>Answer:</strong> Git is a version-control system used to track changes in code.</div>
+<span class="category">Computer</span>
+</div>
+
+<div class="step" data-category="Computer">
+<div class="step-number">STEP 86</div>
+<div class="question">What is GitHub?</div>
+<div class="answer"><strong>Answer:</strong> GitHub is a platform for hosting and collaborating on software projects.</div>
+<span class="category">Computer</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 87</div>
+<div class="question">What is a digital signature?</div>
+<div class="answer"><strong>Answer:</strong> A digital signature helps verify authenticity and integrity of digital data.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 88</div>
+<div class="question">What is public-key cryptography?</div>
+<div class="answer"><strong>Answer:</strong> It uses a pair of mathematically related keys for cryptographic operations.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 89</div>
+<div class="question">What is hashing?</div>
+<div class="answer"><strong>Answer:</strong> Hashing converts data into a fixed-length value using a hash function.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 90</div>
+<div class="question">What is TLS?</div>
+<div class="answer"><strong>Answer:</strong> TLS helps protect data transmitted over networks.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 91</div>
+<div class="question">What is endpoint security?</div>
+<div class="answer"><strong>Answer:</strong> Endpoint security protects devices such as computers and phones.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 92</div>
+<div class="question">What is access logging?</div>
+<div class="answer"><strong>Answer:</strong> Access logging records attempts and events related to resource access.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 93</div>
+<div class="question">What is security monitoring?</div>
+<div class="answer"><strong>Answer:</strong> Security monitoring observes systems for suspicious or unusual activity.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 94</div>
+<div class="question">What is risk assessment?</div>
+<div class="answer"><strong>Answer:</strong> Risk assessment identifies threats, vulnerabilities and potential impact.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 95</div>
+<div class="question">What is defense in depth?</div>
+<div class="answer"><strong>Answer:</strong> Defense in depth uses multiple layers of security controls.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 96</div>
+<div class="question">What is a security incident?</div>
+<div class="answer"><strong>Answer:</strong> A security incident is an event that may compromise security.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 97</div>
+<div class="question">What is incident containment?</div>
+<div class="answer"><strong>Answer:</strong> Containment limits the impact and spread of a security incident.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 98</div>
+<div class="question">What is recovery?</div>
+<div class="answer"><strong>Answer:</strong> Recovery restores affected systems and services after an incident.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 99</div>
+<div class="question">What is security awareness?</div>
+<div class="answer"><strong>Answer:</strong> Security awareness teaches people how to recognize and avoid security risks.</div>
+<span class="category">Security</span>
+</div>
+
+<div class="step" data-category="Security">
+<div class="step-number">STEP 100</div>
+<div class="question">What is the most important rule of ethical hacking?</div>
+<div class="answer">
+<strong>Answer:</strong>
+Always have clear permission before testing a system.
+Only practice on systems you own or are authorized to test.
+</div>
+<span class="category">Security</span>
+</div>
+
+</div>
+</div><!-- end lessons pane -->
+
+<div id="quizPane" class="interface-pane" style="display:none">
+<!-- MCQ -->
+
+<div class="section-title">
+
+<h2>📝 20 MCQ Challenge</h2>
+
+<p>Select an answer to test yourself.</p>
+
+</div>
+
+
+<div id="mcqContainer">
+
+
+<div class="mcq">
+
+<h3>1. Which one is an operating system?</h3>
+
+<button class="option" onclick="answer(this,true)">A. Linux</button>
+<button class="option" onclick="answer(this,false)">B. HTML</button>
+<button class="option" onclick="answer(this,false)">C. HTTP</button>
+<button class="option" onclick="answer(this,false)">D. DNS</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>2. What does DNS mainly do?</h3>
+
+<button class="option" onclick="answer(this,false)">A. Stores passwords</button>
+<button class="option" onclick="answer(this,true)">B. Translates domain names to IP addresses</button>
+<button class="option" onclick="answer(this,false)">C. Creates RAM</button>
+<button class="option" onclick="answer(this,false)">D. Edits photos</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>3. Which protocol is used for secure web communication?</h3>
+
+<button class="option" onclick="answer(this,true)">A. HTTPS</button>
+<button class="option" onclick="answer(this,false)">B. FTP</button>
+<button class="option" onclick="answer(this,false)">C. TXT</button>
+<button class="option" onclick="answer(this,false)">D. JPG</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>4. What does IP stand for?</h3>
+
+<button class="option" onclick="answer(this,true)">A. Internet Protocol</button>
+<button class="option" onclick="answer(this,false)">B. Internal Program</button>
+<button class="option" onclick="answer(this,false)">C. Internet Program</button>
+<button class="option" onclick="answer(this,false)">D. Input Process</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>5. Which command shows the current directory?</h3>
+
+<button class="option" onclick="answer(this,false)">A. ls</button>
+<button class="option" onclick="answer(this,true)">B. pwd</button>
+<button class="option" onclick="answer(this,false)">C. cd</button>
+<button class="option" onclick="answer(this,false)">D. mkdir</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>6. Which command lists files?</h3>
+
+<button class="option" onclick="answer(this,true)">A. ls</button>
+<button class="option" onclick="answer(this,false)">B. pwd</button>
+<button class="option" onclick="answer(this,false)">C. cd</button>
+<button class="option" onclick="answer(this,false)">D. clear</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>7. Kali Linux is commonly used for?</h3>
+
+<button class="option" onclick="answer(this,false)">A. Music only</button>
+<button class="option" onclick="answer(this,true)">B. Security testing</button>
+<button class="option" onclick="answer(this,false)">C. Drawing</button>
+<button class="option" onclick="answer(this,false)">D. Gaming only</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>8. What does VPN stand for?</h3>
+
+<button class="option" onclick="answer(this,true)">A. Virtual Private Network</button>
+<button class="option" onclick="answer(this,false)">B. Very Public Network</button>
+<button class="option" onclick="answer(this,false)">C. Virtual Program Node</button>
+<button class="option" onclick="answer(this,false)">D. Verified Private Node</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>9. Which is a transport protocol?</h3>
+
+<button class="option" onclick="answer(this,true)">A. TCP</button>
+<button class="option" onclick="answer(this,false)">B. HTML</button>
+<button class="option" onclick="answer(this,false)">C. CSS</button>
+<button class="option" onclick="answer(this,false)">D. JPG</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>10. What does HTTPS help provide?</h3>
+
+<button class="option" onclick="answer(this,true)">A. Protected web communication</button>
+<button class="option" onclick="answer(this,false)">B. More RAM</button>
+<button class="option" onclick="answer(this,false)">C. Faster CPU</button>
+<button class="option" onclick="answer(this,false)">D. Free storage</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>11. What is a firewall?</h3>
+
+<button class="option" onclick="answer(this,true)">A. Network traffic control system</button>
+<button class="option" onclick="answer(this,false)">B. Browser</button>
+<button class="option" onclick="answer(this,false)">C. Programming language</button>
+<button class="option" onclick="answer(this,false)">D. Database</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>12. What is phishing?</h3>
+
+<button class="option" onclick="answer(this,true)">A. Social engineering technique</button>
+<button class="option" onclick="answer(this,false)">B. Programming language</button>
+<button class="option" onclick="answer(this,false)">C. CPU type</button>
+<button class="option" onclick="answer(this,false)">D. Cable</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>13. What does 2FA provide?</h3>
+
+<button class="option" onclick="answer(this,true)">A. Extra authentication security</button>
+<button class="option" onclick="answer(this,false)">B. More storage</button>
+<button class="option" onclick="answer(this,false)">C. Faster Internet</button>
+<button class="option" onclick="answer(this,false)">D. Better graphics</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>14. What is malware?</h3>
+
+<button class="option" onclick="answer(this,true)">A. Malicious software</button>
+<button class="option" onclick="answer(this,false)">B. Network cable</button>
+<button class="option" onclick="answer(this,false)">C. Browser</button>
+<button class="option" onclick="answer(this,false)">D. Monitor</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>15. What is encryption?</h3>
+
+<button class="option" onclick="answer(this,true)">A. Transforming data to protect it</button>
+<button class="option" onclick="answer(this,false)">B. Deleting data</button>
+<button class="option" onclick="answer(this,false)">C. Increasing RAM</button>
+<button class="option" onclick="answer(this,false)">D. Formatting</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>16. Which language structures web pages?</h3>
+
+<button class="option" onclick="answer(this,true)">A. HTML</button>
+<button class="option" onclick="answer(this,false)">B. CSS</button>
+<button class="option" onclick="answer(this,false)">C. SQL</button>
+<button class="option" onclick="answer(this,false)">D. Bash</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>17. Which language styles web pages?</h3>
+
+<button class="option" onclick="answer(this,false)">A. HTML</button>
+<button class="option" onclick="answer(this,true)">B. CSS</button>
+<button class="option" onclick="answer(this,false)">C. DNS</button>
+<button class="option" onclick="answer(this,false)">D. TCP</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>18. Which language adds interaction to websites?</h3>
+
+<button class="option" onclick="answer(this,true)">A. JavaScript</button>
+<button class="option" onclick="answer(this,false)">B. DNS</button>
+<button class="option" onclick="answer(this,false)">C. IP</button>
+<button class="option" onclick="answer(this,false)">D. TCP</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>19. What is the first rule of ethical hacking?</h3>
+
+<button class="option" onclick="answer(this,false)">A. Test anything</button>
+<button class="option" onclick="answer(this,true)">B. Have authorization</button>
+<button class="option" onclick="answer(this,false)">C. Share passwords</button>
+<button class="option" onclick="answer(this,false)">D. Disable security</button>
+
+<div class="result"></div>
+
+</div>
+
+
+<div class="mcq">
+
+<h3>20. What does CIA stand for?</h3>
+
+<button class="option" onclick="answer(this,true)">A. Confidentiality, Integrity, Availability</button>
+<button class="option" onclick="answer(this,false)">B. Computer, Internet, Access</button>
+<button class="option" onclick="answer(this,false)">C. Control, Internet, Authentication</button>
+<button class="option" onclick="answer(this,false)">D. Cyber, Information, Access</button>
+
+<div class="result"></div>
+
+</div>
+
+
+</div>
+
+
+<div class="score-box">
+
+<h2>Your MCQ Score</h2>
+
+<div id="score">0 / 20</div>
+
+<button class="restart" onclick="restartQuiz()">
+Restart Quiz
+</button>
+
+</div>
+</div><!-- end quiz pane -->
+
+<div id="glossaryPane" class="interface-pane" style="display:none">
+<section class="section-title"><h2>📖 Quick Glossary</h2><p>Short definitions of key terms</p></section>
+<div class="glossary-grid container">
+<div class="glossary-card"><h3>IP Address</h3><p>A number identifying a device on a network.</p></div>
+<div class="glossary-card"><h3>DNS</h3><p>Turns domain names into IP addresses.</p></div>
+<div class="glossary-card"><h3>Firewall</h3><p>Controls network traffic according to rules.</p></div>
+<div class="glossary-card"><h3>Encryption</h3><p>Transforms data to help protect it from unauthorized reading.</p></div>
+<div class="glossary-card"><h3>Phishing</h3><p>A deceptive attempt to obtain sensitive information.</p></div>
+<div class="glossary-card"><h3>2FA</h3><p>Two-factor authentication adds a second verification step.</p></div>
+<div class="glossary-card"><h3>HTTPS</h3><p>Encrypted connection between browser and website.</p></div>
+<div class="glossary-card"><h3>Linux</h3><p>An operating-system family used on desktops and servers.</p></div>
+<div class="glossary-card"><h3>TCP</h3><p>A transport protocol that provides reliable delivery.</p></div>
+<div class="glossary-card"><h3>VPN</h3><p>A virtual private network creates an encrypted tunnel to a VPN service.</p></div>
+</div></div>
+
+<div id="roadmapPane" class="interface-pane" style="display:none">
+<section class="section-title"><h2>🧭 Learning Roadmap</h2><p>A beginner-friendly order for building your skills</p></section>
+<div class="extra-grid">
+<div class="info-card"><h3>01 · Computer Basics</h3><p>Understand hardware, operating systems, files, folders and basic troubleshooting.</p></div>
+<div class="info-card"><h3>02 · Linux Basics</h3><p>Learn the terminal, navigation, file permissions and everyday commands.</p></div>
+<div class="info-card"><h3>03 · Networking</h3><p>Study IP, DNS, routers, ports, protocols and how the web works.</p></div>
+<div class="info-card"><h3>04 · Security Concepts</h3><p>Explore authentication, encryption, privacy, threat awareness and defensive practices.</p></div>
+<div class="info-card"><h3>05 · Defensive Tools</h3><p>Understand logs, updates, backups and security tools in controlled learning environments.</p></div>
+<div class="info-card"><h3>06 · Review & Projects</h3><p>Use safe, permission-based labs, document what you learn and revisit weak topics.</p></div>
+</div></div>
+<div id="tipsPane" class="interface-pane" style="display:none">
+<section class="section-title"><h2>💡 Study Tips</h2><p>Suggestions to make learning easier</p></section>
+<div class="extra-grid">
+<div class="info-card"><h3>⏱️ Short Sessions</h3><p>Study one or two topics at a time, then take a break.</p></div>
+<div class="info-card"><h3>📝 Keep Notes</h3><p>Write each new term in your own words and include a simple example.</p></div>
+<div class="info-card"><h3>🔁 Review</h3><p>Revisit older lessons and quiz yourself without looking at the answer first.</p></div>
+<div class="info-card"><h3>🧩 Build Gradually</h3><p>Learn basics before advanced topics. Ask why each concept works.</p></div>
+<div class="info-card"><h3>🎯 Set Small Goals</h3><p>Try a few lessons per session instead of rushing through the whole course.</p></div>
+<div class="info-card"><h3>📚 Use Trusted Sources</h3><p>Prefer official documentation and beginner-friendly educational resources.</p></div>
+</div></div>
+<div id="safePane" class="interface-pane" style="display:none">
+<section class="section-title"><h2>🧪 Safe Practice & Ethics</h2><p>Practice responsibly and protect others</p></section>
+<div class="extra-grid">
+<div class="info-card"><h3>🛡️ Permission First</h3><p>Only assess devices, accounts and networks you own or have explicit permission to use.</p></div>
+<div class="info-card"><h3>🏠 Use Training Labs</h3><p>Choose intentionally vulnerable practice labs designed for education, not real targets.</p></div>
+<div class="info-card"><h3>🔐 Protect Data</h3><p>Never collect, share or expose other people's passwords, private data or files.</p></div>
+<div class="info-card"><h3>🧹 Responsible Reporting</h3><p>If you discover a security issue, stop, avoid accessing data, and report it privately to the responsible owner.</p></div>
+</div></div>
+
+</main>
+
+
+<footer>
+
+<p>🛡️ CyberNex Academy</p>
+
+<p>
+Developer Name:
+<strong>M.M.M.Meherab</strong>
+</p>
+
+<p>Learn • Practice • Stay Ethical</p>
+
+</footer>
+
+
+<script>
+
+/* Theme: apply both body class and explicit theme data, restore safely */
+const themeButton=document.getElementById("themeButton");
+function setTheme(isLight){document.body.classList.toggle("light",!!isLight);document.documentElement.style.colorScheme=isLight?"light":"dark";themeButton.textContent=isLight?"☀️":"🌙";themeButton.setAttribute("aria-label",isLight?"Switch to dark mode":"Switch to light mode");}
+function toggleTheme(){const light=!document.body.classList.contains("light");setTheme(light);try{localStorage.setItem("cybernex-theme",light?"light":"dark");}catch(e){}}
+try{setTheme(localStorage.getItem("cybernex-theme")==="light");}catch(e){setTheme(false)}
+function showPane(id,button){document.querySelectorAll(".interface-pane").forEach(p=>p.style.display="none");const pane=document.getElementById(id);if(pane)pane.style.display="block";document.querySelectorAll(".interface-nav button").forEach(b=>b.classList.remove("active"));if(button)button.classList.add("active");window.scrollTo({top:0,behavior:"smooth"});}
+/* SEARCH AND FILTER work together */
+let activeCategory="all";
+function applyFilters(){
+  const query=document.getElementById("searchBox").value.trim().toLowerCase();
+  const lessonCards=document.querySelectorAll(".step");
+  let visible=0;
+  lessonCards.forEach(card=>{
+    const categoryMatch=activeCategory==="all"||card.dataset.category===activeCategory;
+    const searchMatch=card.innerText.toLowerCase().includes(query);
+    const show=categoryMatch&&searchMatch;
+    card.classList.toggle("hidden",!show);
+    if(show)visible++;
+  });
+  const noResults=document.getElementById("noResults");
+  if(noResults)noResults.style.display=visible===0?"block":"none";
+}
+function searchSteps(){applyFilters();}
+function filterCategory(category,button){
+  activeCategory=category;
+  document.querySelectorAll(".filter").forEach(btn=>btn.classList.remove("active"));
+  if(button)button.classList.add("active");
+  applyFilters();
+}
+
+/* REAL LESSON COMPLETION progress, saved on this browser */
+const lessonCards=document.querySelectorAll(".step");
+let completedLessons=new Set();
+try{
+  const saved=JSON.parse(localStorage.getItem("cybernex-completed")||"[]");
+  if(Array.isArray(saved))completedLessons=new Set(saved.filter(n=>Number.isInteger(n)&&n>=1&&n<=100));
+}catch(e){completedLessons=new Set();}
+function updateProgress(){
+  const count=completedLessons.size;
+  const total=lessonCards.length;
+  const pct=total?Math.round(count/total*100):0;
+  document.getElementById("progressBar").style.width=pct+"%";
+  document.getElementById("progressText").innerText=count+" / "+total+" ("+pct+"%)";
+}
+lessonCards.forEach((card,index)=>{
+  const number=index+1;
+  const actions=document.createElement("div");
+  actions.className="step-actions";
+  const btn=document.createElement("button");
+  btn.className="complete-btn";
+  btn.type="button";
+  btn.textContent=completedLessons.has(number)?"✓ Completed":"Mark as completed";
+  btn.classList.toggle("done",completedLessons.has(number));
+  card.classList.toggle("is-completed",completedLessons.has(number));
+  btn.addEventListener("click",()=>{
+    if(completedLessons.has(number))completedLessons.delete(number);else completedLessons.add(number);
+    card.classList.toggle("is-completed",completedLessons.has(number));
+    btn.classList.toggle("done",completedLessons.has(number));
+    btn.textContent=completedLessons.has(number)?"✓ Completed":"Mark as completed";
+    try{localStorage.setItem("cybernex-completed",JSON.stringify([...completedLessons]));}catch(e){}
+    updateProgress();
+  });
+  actions.appendChild(btn);card.appendChild(actions);
+});
+updateProgress();
+
+/* MCQ scoring: identify correct option, mark selected and reveal answer */
+let score=0,answered=0;const totalMCQ=document.querySelectorAll(".mcq").length;
+document.querySelectorAll(".mcq").forEach(mcq=>{const options=mcq.querySelectorAll(".option");options.forEach(btn=>{const correct=btn.getAttribute("onclick")?.includes("answer(this,true)");btn.dataset.correct=correct?"true":"false";btn.removeAttribute("onclick");btn.addEventListener("click",()=>answer(btn));});});
+function answer(button){const mcq=button.closest(".mcq");if(!mcq||mcq.dataset.answered==="yes")return;mcq.dataset.answered="yes";const options=mcq.querySelectorAll(".option");let correctButton=null;options.forEach(btn=>{btn.disabled=true;if(btn.dataset.correct==="true")correctButton=btn;});const result=mcq.querySelector(".result");if(button.dataset.correct==="true"){button.classList.add("correct");result.textContent="✅ Correct answer!";result.style.color="var(--good)";score++;}else{button.classList.add("wrong");if(correctButton)correctButton.classList.add("correct");result.textContent="❌ Incorrect. The correct answer is highlighted above.";result.style.color="var(--wrong)";}answered++;const scoreEl=document.getElementById("score");if(scoreEl)scoreEl.textContent=score+" / "+totalMCQ+" • "+answered+" answered";}
+function restartQuiz(){score=0;answered=0;const scoreEl=document.getElementById("score");if(scoreEl)scoreEl.textContent="0 / "+totalMCQ;document.querySelectorAll(".mcq").forEach(mcq=>{mcq.dataset.answered="";mcq.querySelectorAll(".option").forEach(btn=>{btn.disabled=false;btn.classList.remove("correct","wrong");});const result=mcq.querySelector(".result");if(result){result.textContent="";result.style.color="";}});}
+/* Translation widget */
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'bn,hi,ur,ar,es,fr,de,zh-CN,ja,ko,pt,ru,en',layout:google.translate.TranslateElement.InlineLayout.SIMPLE},'google_translate_element');}
+</script>
+
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
