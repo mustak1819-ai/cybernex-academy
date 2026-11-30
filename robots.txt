@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mustak1819-ai.github.io/cybernex-academy/sitemap.xml
